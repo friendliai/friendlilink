@@ -4,5 +4,5 @@
   "@deepseek-ai/dsh-llm": "0.0.1-rc.1",
   "hermes-agent": "0.23.4",
   "opencode-ai": "1.19.6",
-  "@earendil-works/pi-coding-agent": "1.6.1"
+  "@earendil-works/pi-coding-agent": "1.7.0"
 }
