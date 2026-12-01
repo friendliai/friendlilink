@@ -1,8 +1,8 @@
 {
-  "@anthropic-ai/claude-code": "2.1.332",
+  "@anthropic-ai/claude-code": "2.1.333",
   "@openai/codex": "0.172.0",
   "@deepseek-ai/dsh-llm": "0.0.1-rc.1",
-  "hermes-agent": "0.23.1",
+  "hermes-agent": "0.23.5",
   "opencode-ai": "1.19.6",
   "@earendil-works/pi-coding-agent": "1.7.0"
 }
