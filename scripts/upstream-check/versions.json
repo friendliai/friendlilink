@@ -1,5 +1,5 @@
 {
-  "@anthropic-ai/claude-code": "2.1.333",
+  "@anthropic-ai/claude-code": "2.1.334",
   "@openai/codex": "0.172.0",
   "@deepseek-ai/dsh-llm": "0.0.1-rc.1",
   "hermes-agent": "0.23.5",
